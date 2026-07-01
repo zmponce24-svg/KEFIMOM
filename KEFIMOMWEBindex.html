@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KefiMOM - Cómo empezar a tomar Kéfir</title>
+    <style>
+        :root {
+            --primary-pink: #ffdae0;
+            --dark-pink: #ff6b8b;
+            --primary-blue: #e3f2fd;
+            --dark-blue: #4a90e2;
+            --text-color: #2c3e50;
+            --purple-accent: #8e44ad;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fafafa;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-pink));
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--dark-blue);
+            margin-bottom: 5px;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            color: var(--purple-accent);
+            margin: 0 0 10px 0;
+        }
+        .subtitle {
+            font-size: 1.5rem;
+            background-color: white;
+            display: inline-block;
+            padding: 5px 20px;
+            border-radius: 20px;
+            color: var(--dark-pink);
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .destacado-badge {
+            background-color: white;
+            border: 3px dashed var(--dark-pink);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 300px;
+            margin: 0 auto 40px auto;
+        }
+        .destacado-badge .cantidad {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--dark-pink);
+            display: block;
+        }
+        .grid-pasos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .paso-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--dark-blue);
+        }
+        .paso-card:nth-child(even) {
+            border-top: 5px solid var(--dark-pink);
+        }
+        .paso-numero {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .frase-final {
+            text-align: center;
+            margin: 60px 0;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--primary-pink), var(--primary-blue));
+            border-radius: 30px;
+        }
+        .frase-final p {
+            font-size: 1.8rem;
+            font-style: italic;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--dark-pink), var(--purple-accent));
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Cómo empezar a tomar</h2>
+        <h1>KÉFIR</h1>
+        <div class="subtitle">Por primera vez</div>
+    </header>
+
+    <div class="container">
+        <div class="destacado-badge">
+            <h3>Empieza con</h3>
+            <span class="cantidad">50 ml</span>
+            <h3>al día</h3>
+        </div>
+
+        <div class="grid-pasos">
+            <div class="paso-card">
+                <div class="paso-numero">🥛 1. Inicia poco a poco</div>
+                <p>Comienza con 50 ml al día para que tu cuerpo se adapte perfectamente.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">📈 2. Aumenta gradualmente</div>
+                <p>Si te sientes bien, puedes aumentar hasta llegar a 1 vaso (200 ml) al día.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">🌅 3. Se toma en ayunas</div>
+                <p>Es el mejor momento para absorber todos sus nutrientes y probióticos.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">🌙 4. Se toma antes de dormir</div>
+                <p>Ayuda a tu sistema digestivo y favorece tu bienestar intestinal mientras descansas.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">💧 5. Bebe suficiente agua</div>
+                <p>Acompaña tu kéfir con agua durante el día para mantener tu cuerpo hidratado.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">❤️ 6. Escucha a tu cuerpo</div>
+                <p>Cada organismo es único. Toma lo que te haga sentir bien y disfruta sus beneficios.</p>
+            </div>
+        </div>
+
+        <div class="frase-final">
+            <p>Un pequeño hábito diario <strong>puede generar grandes cambios</strong></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🌸 HECHO CON AMOR, 100% ARTESANAL Y NATURAL 🌸</p>
+        <a href="https://instagram.com/" target="_blank" class="cta-button">📩 Enviar DM para pedir KefiMOM</a>
+    </footer>
+
+</body>
+</html>
